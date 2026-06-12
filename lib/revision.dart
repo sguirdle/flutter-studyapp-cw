@@ -39,15 +39,15 @@ class _MyHomePageState extends State<MyHomePage> {
     return Scaffold( 
       body: ListView( 
         children: <Widget>[ 
-          Container( 
+          SizedBox( 
             height: 50, 
             child: const Center(child: Text('test A')), 
           ), 
-          Container( 
+          SizedBox( 
             height: 50, 
             child: const Center(child: Text('test B')), 
           ), 
-          Container( 
+          SizedBox( 
             height: 50, 
             child: const Center(child: Text('test C')), 
           ), 
